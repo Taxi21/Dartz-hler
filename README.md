@@ -1,4 +1,4 @@
-# Dartzähler
+# Dartscore
 
 Dartscore-Tracker for Windows and other operating systems.
 

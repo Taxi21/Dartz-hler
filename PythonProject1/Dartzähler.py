@@ -11,11 +11,11 @@ anzahl_personen = []
 
 
 
-max_punktzahl = int(input("Welchen modus möchtet ihr spielen (501/301): "))
+max_punktzahl = int(input("Which mode would you like to play (501/301): "))
 
 
 
-anzahl = int(input("Wie viele spieler gibt es: "))
+anzahl = int(input("How many players are there: "))
 
 punktzahl_spieler = [max_punktzahl for p in range (1, anzahl+1)]
 for anzahl_personen in range (0, anzahl):
@@ -23,7 +23,7 @@ for anzahl_personen in range (0, anzahl):
 
 
 for i in range (1, anzahl+1):
-    namen = input(f"wie heisst die Person{i}: ")
+    namen = input(f"What is the name of person {i}: ")
     personen.append(namen)
 
 
@@ -38,10 +38,10 @@ def Punktzahl (wurfpunktzahl):
 
 
 while gewonnen != True:
-    print(f"--Wurf von {personen[reihenfolge]}--")
-    wurfpunktzahl1= input(f"wie viele punkte hatte {personen[reihenfolge]} im ersten Wurf: ").lower().strip()
-    wurfpunktzahl2= input(f"wie viele punkte hatte {personen[reihenfolge]} im zweiten Wurf: ").lower().strip()
-    wurfpunktzahl3= input(f"wie viele punkte hatte {personen[reihenfolge]} im dritten Wurf: ").lower().strip()
+    print(f"--Throw by {personen[reihenfolge]}--")
+    wurfpunktzahl1= input(f"How many points did {personen[reihenfolge]} score in the first throw: ").lower().strip()
+    wurfpunktzahl2= input(f"How many points did {personen[reihenfolge]} score in the second throw: ").lower().strip()
+    wurfpunktzahl3= input(f"How many points did {personen[reihenfolge]} score in the third throw: ").lower().strip()
 
 
     Punktzahl(wurfpunktzahl1)
@@ -66,10 +66,10 @@ while gewonnen != True:
     if reihenfolge == anzahl:
         reihenfolge = 0
 
-        print("\n--- Runden-Überblick ---")
+        print("\n--- Round Overview ---")
         for name, punkte in zip(personen, punktzahl_spieler):
-            print(f"{name}: {punkte} Punkte")
+            print(f"{name}: {punkte} Points")
         print("------------------------\n")
 
 
-print(f"--Glückwunsch {personen[reihenfolge]}! du hast gewonnen--")
+print(f"--Congratulations {personen[reihenfolge]}! You won--")
